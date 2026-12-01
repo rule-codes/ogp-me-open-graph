@@ -1,0 +1,45 @@
+import Ogp_Me_Open_Graph
+import Testing
+
+@Suite
+struct `Ogp.Locale Tests` {
+
+    @Test(arguments: [
+        ("en_US", "en_US"),
+        ("en_us", "en_US"),
+        ("fr", "fr"),
+        ("fil", "fil"),
+        ("es_419", "es_419"),
+    ])
+    func `a locale reads as an RFC 5646 tag and writes back in the protocol's form`(
+        _ text: String,
+        _ written: String
+    ) throws(Ogp.Locale.Error) {
+        #expect(try Ogp.Locale(text).description == written)
+    }
+
+    @Test
+    func `a locale holds the tag of its language and region`() throws {
+        let locale = try Ogp.Locale("en_GB")
+        #expect(locale.tag == (try IETF.RFC.`5646`.Tag("en-GB")))
+        #expect(locale.tag.value == "en-GB")
+        #expect(locale.tag.region != nil)
+    }
+
+    @Test
+    func `a hyphen, a subtag the form cannot carry, or text that is no tag is refused`() throws {
+        #expect(throws: Ogp.Locale.Error.hyphen("en-US")) { _ = try Ogp.Locale("en-US") }
+        let script = try IETF.RFC.`5646`.Tag("zh-Hant-TW")
+        #expect(throws: Ogp.Locale.Error.form(script)) { _ = try Ogp.Locale("zh_Hant_TW") }
+        #expect(throws: Ogp.Locale.Error.form(script)) { _ = try Ogp.Locale(script) }
+        do throws(Ogp.Locale.Error) {
+            _ = try Ogp.Locale("e")
+            Issue.record("e was read")
+        } catch {
+            guard case .tag = error else {
+                Issue.record("expected .tag, got \(error)")
+                return
+            }
+        }
+    }
+}

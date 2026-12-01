@@ -1,0 +1,12 @@
+# .github/metadata.yaml
+description: "Swift implementation of the Open Graph protocol (ogp.me): page metadata as typed values, written as and read from property and content pairs."
+topics:
+  - standards
+  - open-graph
+  - ogp
+  - metadata
+  - html
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: standards
