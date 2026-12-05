@@ -25,9 +25,9 @@ let package = Package(
         .target(
             name: "Ogp Me Open Graph",
             dependencies: [
-                .product(name: "RFC 2045", package: "ietf-rfc-2045"),
-                .product(name: "RFC 3986", package: "ietf-rfc-3986"),
-                .product(name: "RFC 5646", package: "ietf-rfc-5646"),
+                .product(name: "IETF RFC 2045", package: "ietf-rfc-2045"),
+                .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
+                .product(name: "IETF RFC 5646", package: "ietf-rfc-5646"),
                 .product(name: "Cardinal", package: "cardinal"),
                 .product(name: "ISO 8601", package: "iso-8601"),
             ]
