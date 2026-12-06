@@ -1,4 +1,4 @@
-extension Ogp {
+extension Ogp.OpenGraph {
 
     /// The word before the title in a sentence: `og:determiner`.
     public enum Determiner: Sendable, Hashable, CaseIterable {
@@ -17,7 +17,7 @@ extension Ogp {
     }
 }
 
-extension Ogp.Determiner: CustomStringConvertible {
+extension Ogp.OpenGraph.Determiner: CustomStringConvertible {
 
     /// The `og:determiner` content.
     public var description: String {
@@ -31,7 +31,7 @@ extension Ogp.Determiner: CustomStringConvertible {
     }
 }
 
-extension Ogp.Determiner {
+extension Ogp.OpenGraph.Determiner {
 
     /// Reads an `og:determiner` content; nil for any other text.
     public init?(_ content: some StringProtocol) {

@@ -1,11 +1,11 @@
-extension Ogp.Object {
+extension Ogp.OpenGraph.Object {
 
     /// The pairs a page's head carries, in the order the protocol shows them:
     /// the basic metadata, the optional metadata, then the properties of the object type.
-    public var pairs: [Ogp.Pair] {
-        var pairs: [Ogp.Pair] = []
+    public var pairs: [Ogp.OpenGraph.Pair] {
+        var pairs: [Ogp.OpenGraph.Pair] = []
         func add(_ property: String, _ content: String?) {
-            if let content { pairs.append(Ogp.Pair(property, content)) }
+            if let content { pairs.append(Ogp.OpenGraph.Pair(property, content)) }
         }
         add("og:title", title)
         add("og:type", kind.name)

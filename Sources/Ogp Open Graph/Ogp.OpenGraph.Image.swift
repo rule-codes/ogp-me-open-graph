@@ -1,4 +1,4 @@
-extension Ogp {
+extension Ogp.OpenGraph {
 
     /// `og:image` and its structured properties.
     public struct Image: Sendable, Hashable {

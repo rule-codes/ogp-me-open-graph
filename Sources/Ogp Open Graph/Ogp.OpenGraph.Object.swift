@@ -1,43 +1,43 @@
-extension Ogp {
+extension Ogp.OpenGraph {
 
     /// The Open Graph metadata of one page.
     public struct Object: Sendable, Hashable {
 
         public var title: String
 
-        public var kind: Ogp.Kind
+        public var kind: Ogp.OpenGraph.Kind
 
         /// The images, first the preferred one; the protocol requires at least one.
-        public var images: [Ogp.Image]
+        public var images: [Ogp.OpenGraph.Image]
 
         public var url: IETF.RFC.`3986`.URI
 
         public var description: String?
 
-        public var determiner: Ogp.Determiner?
+        public var determiner: Ogp.OpenGraph.Determiner?
 
-        public var locale: Ogp.Locale?
+        public var locale: Ogp.OpenGraph.Locale?
 
-        public var alternateLocales: [Ogp.Locale]
+        public var alternateLocales: [Ogp.OpenGraph.Locale]
 
         public var siteName: String?
 
-        public var audio: [Ogp.Audio]
+        public var audio: [Ogp.OpenGraph.Audio]
 
-        public var videos: [Ogp.Video]
+        public var videos: [Ogp.OpenGraph.Video]
 
         public init(
             title: String,
-            kind: Ogp.Kind,
-            images: [Ogp.Image],
+            kind: Ogp.OpenGraph.Kind,
+            images: [Ogp.OpenGraph.Image],
             url: IETF.RFC.`3986`.URI,
             description: String? = nil,
-            determiner: Ogp.Determiner? = nil,
-            locale: Ogp.Locale? = nil,
-            alternateLocales: [Ogp.Locale] = [],
+            determiner: Ogp.OpenGraph.Determiner? = nil,
+            locale: Ogp.OpenGraph.Locale? = nil,
+            alternateLocales: [Ogp.OpenGraph.Locale] = [],
             siteName: String? = nil,
-            audio: [Ogp.Audio] = [],
-            videos: [Ogp.Video] = []
+            audio: [Ogp.OpenGraph.Audio] = [],
+            videos: [Ogp.OpenGraph.Video] = []
         ) {
             self.title = title
             self.kind = kind

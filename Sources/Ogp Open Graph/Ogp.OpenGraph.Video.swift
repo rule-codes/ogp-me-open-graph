@@ -1,4 +1,4 @@
-extension Ogp {
+extension Ogp.OpenGraph {
 
     /// `og:video` and its structured properties.
     public struct Video: Sendable, Hashable {

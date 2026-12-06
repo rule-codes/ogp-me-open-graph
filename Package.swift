@@ -12,7 +12,7 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "Ogp Me Open Graph", targets: ["Ogp Me Open Graph"])
+        .library(name: "Ogp Open Graph", targets: ["Ogp Open Graph"])
     ],
     dependencies: [
         .package(url: "https://github.com/rule-codes/ietf-rfc-2045", branch: "main", traits: ["Coder"]),
@@ -23,7 +23,7 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "Ogp Me Open Graph",
+            name: "Ogp Open Graph",
             dependencies: [
                 .product(name: "IETF RFC 2045", package: "ietf-rfc-2045"),
                 .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
@@ -33,9 +33,9 @@ let package = Package(
             ]
         ),
         .testTarget(
-            name: "Ogp Me Open Graph Tests",
+            name: "Ogp Open Graph Tests",
             dependencies: [
-                .target(name: "Ogp Me Open Graph")
+                .target(name: "Ogp Open Graph")
             ]
         ),
     ],

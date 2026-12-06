@@ -1,4 +1,4 @@
-extension Ogp {
+extension Ogp.OpenGraph {
 
     public enum Error: Swift::Error, Sendable, Hashable {
 

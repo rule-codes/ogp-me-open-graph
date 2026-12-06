@@ -1,15 +1,15 @@
-extension Ogp {
+extension Ogp.OpenGraph {
 
     /// The object type, `og:type`, with the properties of its namespace.
     public enum Kind: Sendable, Hashable {
 
         case website
 
-        case article(Ogp.Article)
+        case article(Ogp.OpenGraph.Article)
 
-        case book(Ogp.Book)
+        case book(Ogp.OpenGraph.Book)
 
-        case profile(Ogp.Profile)
+        case profile(Ogp.OpenGraph.Profile)
 
         /// A type this package does not model, such as `video.movie`, by its `og:type` content.
         /// Its properties are not read. A name this package models is read back as its own case.
@@ -17,7 +17,7 @@ extension Ogp {
     }
 }
 
-extension Ogp.Kind {
+extension Ogp.OpenGraph.Kind {
 
     /// The `og:type` content.
     public var name: String {

@@ -1,4 +1,4 @@
-extension Ogp.Locale {
+extension Ogp.OpenGraph.Locale {
 
     public enum Error: Swift::Error, Sendable, Equatable {
 

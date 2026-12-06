@@ -1,4 +1,4 @@
-extension Ogp {
+extension Ogp.OpenGraph {
 
     /// One `<meta property="…" content="…">` element of a page's head.
     public struct Pair: Sendable, Hashable {

@@ -1,4 +1,4 @@
-extension Ogp {
+extension Ogp.OpenGraph {
 
     /// The `book` object type and its `book:` properties.
     public struct Book: Sendable, Hashable {
