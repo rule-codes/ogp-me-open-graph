@@ -1,13 +1,11 @@
 extension Ogp.OpenGraph {
 
-    /// The Open Graph metadata of one page.
     public struct Object: Sendable, Hashable {
 
         public var title: String
 
         public var kind: Ogp.OpenGraph.Kind
 
-        /// The images, first the preferred one; the protocol requires at least one.
         public var images: [Ogp.OpenGraph.Image]
 
         public var url: IETF.RFC.`3986`.URI

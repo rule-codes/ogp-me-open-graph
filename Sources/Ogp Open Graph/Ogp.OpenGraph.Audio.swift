@@ -1,6 +1,5 @@
 extension Ogp.OpenGraph {
 
-    /// `og:audio` and its structured properties.
     public struct Audio: Sendable, Hashable {
 
         public var url: IETF.RFC.`3986`.URI

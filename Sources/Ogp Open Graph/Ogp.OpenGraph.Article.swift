@@ -1,6 +1,5 @@
 extension Ogp.OpenGraph {
 
-    /// The `article` object type and its `article:` properties.
     public struct Article: Sendable, Hashable {
 
         public var publishedTime: ISO.`8601`.DateTime?
@@ -9,7 +8,6 @@ extension Ogp.OpenGraph {
 
         public var expirationTime: ISO.`8601`.DateTime?
 
-        /// The writers, as the URLs of their profiles.
         public var authors: [IETF.RFC.`3986`.URI]
 
         public var section: String?

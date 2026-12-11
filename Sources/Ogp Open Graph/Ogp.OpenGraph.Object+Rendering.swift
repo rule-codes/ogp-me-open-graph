@@ -1,7 +1,5 @@
 extension Ogp.OpenGraph.Object {
 
-    /// The pairs a page's head carries, in the order the protocol shows them:
-    /// the basic metadata, the optional metadata, then the properties of the object type.
     public var pairs: [Ogp.OpenGraph.Pair] {
         var pairs: [Ogp.OpenGraph.Pair] = []
         func add(_ property: String, _ content: String?) {

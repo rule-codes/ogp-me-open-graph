@@ -1,6 +1,5 @@
 extension Ogp.OpenGraph {
 
-    /// The `profile` object type and its `profile:` properties.
     public struct Profile: Sendable, Hashable {
 
         public var firstName: String?

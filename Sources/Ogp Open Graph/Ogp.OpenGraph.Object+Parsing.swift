@@ -1,9 +1,5 @@
 extension Ogp.OpenGraph.Object {
 
-    /// Reads the metadata from a page's pairs.
-    ///
-    /// Pairs whose property is not in the vocabulary are skipped, as are the properties of an
-    /// object type other than the one `og:type` names.
     public init(pairs: some Swift.Sequence<Ogp.OpenGraph.Pair>) throws(Ogp.OpenGraph.Error) {
         let pairs = Array(pairs)
         var reader = Reader()

@@ -1,6 +1,5 @@
 extension Ogp.OpenGraph.Profile {
 
-    /// `profile:gender`, whose values the protocol fixes as `male` and `female`.
     public enum Gender: Sendable, Hashable, CaseIterable {
 
         case male
@@ -11,7 +10,6 @@ extension Ogp.OpenGraph.Profile {
 
 extension Ogp.OpenGraph.Profile.Gender: CustomStringConvertible {
 
-    /// The `profile:gender` content.
     public var description: String {
         switch self {
         case .male: "male"
@@ -22,7 +20,6 @@ extension Ogp.OpenGraph.Profile.Gender: CustomStringConvertible {
 
 extension Ogp.OpenGraph.Profile.Gender {
 
-    /// Reads a `profile:gender` content; nil for any other text.
     public init?(_ content: some StringProtocol) {
         guard let value = Self.allCases.first(where: { $0.description == content }) else { return nil }
         self = value

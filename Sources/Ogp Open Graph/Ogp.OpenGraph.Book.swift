@@ -1,9 +1,7 @@
 extension Ogp.OpenGraph {
 
-    /// The `book` object type and its `book:` properties.
     public struct Book: Sendable, Hashable {
 
-        /// The authors, as the URLs of their profiles.
         public var authors: [IETF.RFC.`3986`.URI]
 
         public var isbn: String?

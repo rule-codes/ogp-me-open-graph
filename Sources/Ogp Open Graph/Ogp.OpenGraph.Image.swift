@@ -1,6 +1,5 @@
 extension Ogp.OpenGraph {
 
-    /// `og:image` and its structured properties.
     public struct Image: Sendable, Hashable {
 
         public var url: IETF.RFC.`3986`.URI

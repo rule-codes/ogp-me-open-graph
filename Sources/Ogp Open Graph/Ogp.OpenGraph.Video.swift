@@ -1,6 +1,5 @@
 extension Ogp.OpenGraph {
 
-    /// `og:video` and its structured properties.
     public struct Video: Sendable, Hashable {
 
         public var url: IETF.RFC.`3986`.URI
