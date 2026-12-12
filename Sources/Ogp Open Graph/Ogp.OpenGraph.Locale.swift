@@ -12,10 +12,9 @@ extension Ogp.OpenGraph {
 
         public init(_ text: some StringProtocol) throws(Ogp.OpenGraph.Locale.Error) {
             guard !text.utf8.contains(0x2D) else { throw .hyphen(String(text)) }
-            let subtags = text.split(separator: "_", omittingEmptySubsequences: false)
             let tag: IETF.RFC.`5646`.Tag
             do throws(IETF.RFC.`5646`.Error) {
-                tag = try IETF.RFC.`5646`.Tag(subtags.joined(separator: "-"))
+                tag = try IETF.RFC.`5646`.Tag(String(decoding: text.utf8.lazy.map { $0 == 0x5F ? 0x2D : $0 }, as: UTF8.self))
             } catch {
                 throw .tag(error)
             }
@@ -27,6 +26,6 @@ extension Ogp.OpenGraph {
 extension Ogp.OpenGraph.Locale: CustomStringConvertible {
 
     public var description: String {
-        tag.value.split(separator: "-").joined(separator: "_")
+        String(decoding: tag.value.utf8.lazy.map { $0 == 0x2D ? 0x5F : $0 }, as: UTF8.self)
     }
 }
